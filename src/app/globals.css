@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-alabaster: #faf9f6;
+  --color-forest: #0f3d2e;
+  --color-forest-dark: #0a2a1f;
+  --color-navy-deep: #0b1320;
+  --color-emerald-accent: #10b981;
+  --color-mint-glow: #34d399;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf9f6;
+    color: #0f172a;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf9f6;
+    color: #0f172a;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle ledger grid motif */
+.bg-ledger-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 61, 46, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 61, 46, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-dark-ledger-grid {
+  background-image:
+    linear-gradient(to right, rgba(52, 211, 153, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 211, 153, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Animated sheen sweep for primary CTAs */
+@keyframes sheen-sweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+  }
+}
+
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::after {
+  animation: sheen-sweep 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Animated subtle gradient border shimmer for $600/mo top tier */
+@keyframes border-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.pro-tier-border {
+  background: linear-gradient(120deg, #10b981, #0f3d2e, #34d399, #0f3d2e);
+  background-size: 260% 260%;
+  animation: border-shimmer 7s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-sheen:hover::after {
+    animation: none;
+  }
+  .pro-tier-border {
+    animation: none;
+  }
+}
