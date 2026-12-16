@@ -75,10 +75,10 @@ export function Hero({ onSelectPlan }: HeroProps) {
 
   return (
     <section className="relative overflow-hidden bg-ledger-grid pt-14 pb-20 sm:pt-20 sm:pb-28">
-      {/* Ambient emerald glow */}
+      {/* Ambient pink glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-[440px] w-[440px] rounded-full bg-emerald-400/15 blur-3xl"
+        className="pointer-events-none absolute -top-24 right-0 h-[440px] w-[440px] rounded-full bg-pink-400/15 blur-3xl"
       />
       <div
         aria-hidden="true"
@@ -93,14 +93,14 @@ export function Hero({ onSelectPlan }: HeroProps) {
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
           className="lg:col-span-6"
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-forest shadow-xs backdrop-blur-xs">
-            <span className="inline-block h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+          <div className="inline-flex items-center gap-2 rounded-full border border-pink-200 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-forest shadow-xs backdrop-blur-xs">
+            <span className="inline-block h-2 w-2 rounded-full bg-pink-500 animate-pulse" />
             <span>Subscription Bookkeeping • $200 to $600/mo</span>
           </div>
 
           <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.4rem] lg:leading-[1.08]">
             Clean books every month.{" "}
-            <span className="bg-gradient-to-r from-forest via-emerald-700 to-emerald-500 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-forest via-pink-600 to-pink-400 bg-clip-text text-transparent">
               Financial models
             </span>{" "}
             when you scale.
@@ -125,7 +125,7 @@ export function Hero({ onSelectPlan }: HeroProps) {
               whileHover={prefersReducedMotion ? undefined : { y: -2 }}
               whileTap={{ scale: 0.98 }}
               transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="btn-sheen group inline-flex items-center gap-2.5 rounded-xl bg-forest px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-forest/20 transition-shadow hover:bg-forest-dark hover:shadow-xl hover:shadow-emerald-900/25"
+              className="btn-sheen group inline-flex items-center gap-2.5 rounded-xl bg-forest px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-forest/20 transition-shadow hover:bg-forest-dark hover:shadow-xl hover:shadow-pink-900/25"
             >
               <span>View Plans — From $200/mo</span>
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -136,24 +136,24 @@ export function Hero({ onSelectPlan }: HeroProps) {
               whileHover={prefersReducedMotion ? undefined : { y: -2 }}
               whileTap={{ scale: 0.98 }}
               transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="group inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-800 shadow-xs transition-colors hover:border-emerald-500/60 hover:bg-emerald-50/40"
+              className="group inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-800 shadow-xs transition-colors hover:border-pink-500/60 hover:bg-pink-50/40"
             >
-              <LineChart className="h-4 w-4 text-emerald-600 transition-transform duration-200 group-hover:scale-110" />
+              <LineChart className="h-4 w-4 text-pink-600 transition-transform duration-200 group-hover:scale-110" />
               <span>Explore $600 Modeling</span>
             </motion.a>
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-slate-600">
             <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+              <CheckCircle2 className="h-4 w-4 text-pink-600" />
               No hourly surprise bills
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+              <CheckCircle2 className="h-4 w-4 text-pink-600" />
               Cancel or switch tiers anytime
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="h-4 w-4 text-emerald-600" />
+              <ShieldCheck className="h-4 w-4 text-pink-600" />
               Read-only bank security
             </span>
           </div>
@@ -181,15 +181,15 @@ export function Hero({ onSelectPlan }: HeroProps) {
             {/* Card Header */}
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
+                <p className="text-xs font-semibold uppercase tracking-wider text-pink-700">
                   Ledgeryak Command Ledger
                 </p>
                 <h2 className="mt-0.5 font-display text-lg font-bold text-slate-900">
                   March Close &amp; Cash Runway
                 </h2>
               </div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 border border-emerald-200/80">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-pink-50 px-3 py-1 text-xs font-semibold text-pink-700 border border-pink-200/80">
+                <span className="h-1.5 w-1.5 rounded-full bg-pink-500" />
                 100% Reconciled
               </span>
             </div>
@@ -198,7 +198,7 @@ export function Hero({ onSelectPlan }: HeroProps) {
             <div className="mt-5 grid grid-cols-3 gap-3">
               <motion.div
                 whileHover={prefersReducedMotion ? undefined : { y: -3 }}
-                className="rounded-xl border border-slate-200/80 bg-alabaster p-3.5 transition-colors hover:border-emerald-300"
+                className="rounded-xl border border-slate-200/80 bg-alabaster p-3.5 transition-colors hover:border-pink-300"
               >
                 <p className="text-[11px] font-medium text-slate-500">
                   Cash Balance
@@ -206,14 +206,14 @@ export function Hero({ onSelectPlan }: HeroProps) {
                 <p className="mt-1 font-mono text-lg font-bold text-slate-900 tabular-nums sm:text-xl">
                   {activeBar.cash}
                 </p>
-                <p className="mt-0.5 text-[11px] font-medium text-emerald-600">
+                <p className="mt-0.5 text-[11px] font-medium text-pink-600">
                   +8.4% vs Feb
                 </p>
               </motion.div>
 
               <motion.div
                 whileHover={prefersReducedMotion ? undefined : { y: -3 }}
-                className="rounded-xl border border-slate-200/80 bg-alabaster p-3.5 transition-colors hover:border-emerald-300"
+                className="rounded-xl border border-slate-200/80 bg-alabaster p-3.5 transition-colors hover:border-pink-300"
               >
                 <p className="text-[11px] font-medium text-slate-500">
                   Projected Runway
@@ -221,14 +221,14 @@ export function Hero({ onSelectPlan }: HeroProps) {
                 <p className="mt-1 font-mono text-lg font-bold text-slate-900 tabular-nums sm:text-xl">
                   24.2 mo
                 </p>
-                <p className="mt-0.5 text-[11px] font-medium text-emerald-600">
+                <p className="mt-0.5 text-[11px] font-medium text-pink-600">
                   Base scenario
                 </p>
               </motion.div>
 
               <motion.div
                 whileHover={prefersReducedMotion ? undefined : { y: -3 }}
-                className="rounded-xl border border-slate-200/80 bg-alabaster p-3.5 transition-colors hover:border-emerald-300"
+                className="rounded-xl border border-slate-200/80 bg-alabaster p-3.5 transition-colors hover:border-pink-300"
               >
                 <p className="text-[11px] font-medium text-slate-500">
                   Close Speed
@@ -248,7 +248,7 @@ export function Hero({ onSelectPlan }: HeroProps) {
                 <span className="font-semibold text-slate-700">
                   6-Month Reconciled Cash Trajectory
                 </span>
-                <span className="font-mono font-semibold text-emerald-700 tabular-nums">
+                <span className="font-mono font-semibold text-pink-700 tabular-nums">
                   {activeBar.month}: {activeBar.cash}
                 </span>
               </div>
@@ -277,8 +277,8 @@ export function Hero({ onSelectPlan }: HeroProps) {
                           }}
                           className={`w-full rounded-t-lg transition-colors duration-200 ${
                             isActive
-                              ? "bg-gradient-to-t from-forest to-emerald-500 shadow-md shadow-emerald-500/20"
-                              : "bg-slate-200 group-hover:bg-emerald-300"
+                              ? "bg-gradient-to-t from-forest to-pink-500 shadow-md shadow-pink-500/20"
+                              : "bg-slate-200 group-hover:bg-pink-300"
                           }`}
                         />
                       </div>
@@ -317,9 +317,9 @@ export function Hero({ onSelectPlan }: HeroProps) {
           {/* Parallax Floating Badge Top-Right */}
           <motion.div
             style={prefersReducedMotion ? undefined : { x: badgeX, y: badgeY }}
-            className="pointer-events-none absolute -top-4 -right-2 hidden rounded-xl border border-emerald-200 bg-white/95 px-3.5 py-2 shadow-lg backdrop-blur-xs sm:flex items-center gap-2"
+            className="pointer-events-none absolute -top-4 -right-2 hidden rounded-xl border border-pink-200 bg-white/95 px-3.5 py-2 shadow-lg backdrop-blur-xs sm:flex items-center gap-2"
           >
-            <Sparkles className="h-4 w-4 text-emerald-600" />
+            <Sparkles className="h-4 w-4 text-pink-600" />
             <span className="text-xs font-semibold text-slate-800">
               Starting at <span className="font-mono text-forest">$200/mo</span>
             </span>

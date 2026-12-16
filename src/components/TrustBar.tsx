@@ -48,11 +48,11 @@ export function TrustBar() {
                 key={item.name}
                 whileHover={prefersReducedMotion ? undefined : { y: -3, scale: 1.03 }}
                 transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
-                className="group flex items-center gap-2 rounded-lg border border-slate-200/90 bg-alabaster px-3.5 py-2 text-xs font-semibold text-slate-600 transition-all hover:border-emerald-400 hover:bg-white hover:text-forest hover:shadow-sm"
+                className="group flex items-center gap-2 rounded-lg border border-slate-200/90 bg-alabaster px-3.5 py-2 text-xs font-semibold text-slate-600 transition-all hover:border-pink-400 hover:bg-white hover:text-forest hover:shadow-sm"
               >
-                <span className="h-2 w-2 rounded-full bg-slate-300 transition-colors group-hover:bg-emerald-500" />
+                <span className="h-2 w-2 rounded-full bg-slate-300 transition-colors group-hover:bg-pink-500" />
                 <span>{item.name}</span>
-                <span className="hidden text-[10px] font-medium text-slate-400 group-hover:text-emerald-700 sm:inline">
+                <span className="hidden text-[10px] font-medium text-slate-400 group-hover:text-pink-700 sm:inline">
                   • {item.category}
                 </span>
               </motion.div>

@@ -27,7 +27,7 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
         {/* Brand Logo */}
         <a
           href="#"
-          className="group flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg"
+          className="group flex items-center gap-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-500 rounded-lg"
         >
           <motion.div
             whileHover={{ rotate: -4, scale: 1.05 }}
@@ -47,13 +47,13 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
               />
               <path
                 d="M8.5 9H11.5M8.5 12H11.5M8.5 15H10.5"
-                stroke="#34D399"
+                stroke="#F472B6"
                 strokeWidth="1.8"
                 strokeLinecap="round"
               />
               <path
                 d="M15 9.5C17 9.5 19 8.2 19 6M15 14.5C17.2 14.5 19 15.8 19 18"
-                stroke="#34D399"
+                stroke="#F472B6"
                 strokeWidth="1.8"
                 strokeLinecap="round"
               />
@@ -63,7 +63,7 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
             <span className="font-display text-lg font-bold tracking-tight text-slate-900 leading-none">
               Ledgeryak
             </span>
-            <span className="text-[10px] font-medium uppercase tracking-wider text-emerald-700">
+            <span className="text-[10px] font-medium uppercase tracking-wider text-pink-700">
               Books &amp; Modeling
             </span>
           </div>
@@ -80,13 +80,13 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
               key={item.href}
               href={item.href}
               onMouseEnter={() => setHoveredNav(item.href)}
-              className="relative px-3.5 py-2 text-sm font-medium text-slate-600 transition-colors hover:text-forest focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 rounded-lg"
+              className="relative px-3.5 py-2 text-sm font-medium text-slate-600 transition-colors hover:text-forest focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-500 rounded-lg"
             >
               {hoveredNav === item.href && (
                 <motion.span
                   layoutId="nav-hover-pill"
                   transition={{ type: "spring", stiffness: 420, damping: 32 }}
-                  className="absolute inset-0 -z-10 rounded-lg bg-emerald-500/10"
+                  className="absolute inset-0 -z-10 rounded-lg bg-pink-500/10"
                 />
               )}
               {item.label}
@@ -98,7 +98,7 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
         <div className="hidden items-center gap-3 md:flex">
           <a
             href="#pricing"
-            className="text-sm font-medium text-slate-600 transition-colors hover:text-forest px-3 py-2 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+            className="text-sm font-medium text-slate-600 transition-colors hover:text-forest px-3 py-2 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-500"
           >
             $200–$600/mo
           </a>
@@ -108,7 +108,7 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
             whileHover={{ y: -2 }}
             whileTap={{ scale: 0.98 }}
             transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="btn-sheen group inline-flex items-center gap-2 rounded-xl bg-forest px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-forest/15 transition-shadow hover:bg-forest-dark hover:shadow-lg hover:shadow-emerald-900/20 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
+            className="btn-sheen group inline-flex items-center gap-2 rounded-xl bg-forest px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-forest/15 transition-shadow hover:bg-forest-dark hover:shadow-lg hover:shadow-pink-900/20 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-500"
           >
             <span>Start at $200/mo</span>
             <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -143,7 +143,7 @@ export function Navbar({ onSelectPlan }: NavbarProps) {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-emerald-50 hover:text-forest"
+                  className="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-pink-50 hover:text-forest"
                 >
                   {item.label}
                 </a>

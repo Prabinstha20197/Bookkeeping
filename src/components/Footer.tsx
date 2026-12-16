@@ -15,7 +15,7 @@ export function Footer({ onSelectPlan }: FooterProps) {
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 border border-emerald-400/30 text-mint-glow">
+              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-pink-500/15 border border-pink-400/30 text-mint-glow">
                 <span className="font-display text-sm font-bold">L</span>
               </div>
               <span className="font-display text-lg font-bold text-white">

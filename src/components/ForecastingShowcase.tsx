@@ -60,7 +60,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
       {/* Ambient glows */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-28 left-1/4 h-[420px] w-[420px] rounded-full bg-emerald-500/12 blur-3xl"
+        className="pointer-events-none absolute -top-28 left-1/4 h-[420px] w-[420px] rounded-full bg-pink-500/15 blur-3xl"
       />
       <div
         aria-hidden="true"
@@ -70,7 +70,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-mint-glow">
+            <div className="inline-flex items-center gap-2 rounded-full border border-pink-400/30 bg-pink-500/10 px-3.5 py-1 text-xs font-semibold text-mint-glow">
               <Sparkles className="h-3.5 w-3.5" />
               <span>Included in Advisory Pro ($600/mo)</span>
             </div>
@@ -133,7 +133,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
                 key={kpi.label}
                 whileHover={prefersReducedMotion ? undefined : { x: 4 }}
                 transition={{ duration: 0.2 }}
-                className="rounded-2xl border border-slate-800 bg-slate-900/75 p-5 transition-colors hover:border-emerald-500/50"
+                className="rounded-2xl border border-pink-950/60 bg-slate-950/55 p-5 transition-colors hover:border-pink-500/50"
               >
                 <p className="text-xs font-medium text-slate-400">{kpi.label}</p>
                 <motion.p
@@ -150,8 +150,8 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
           </div>
 
           {/* Right Interactive Chart */}
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5 sm:p-7 lg:col-span-8 flex flex-col justify-between">
-            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-4">
+          <div className="rounded-2xl border border-pink-950/60 bg-slate-950/60 p-5 sm:p-7 lg:col-span-8 flex flex-col justify-between">
+            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-pink-950/60 pb-4">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-mint-glow">
                   {scenario.label} Model • 12-Month Cash Projection
@@ -162,7 +162,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
               </div>
 
               {/* Hovered Month Live Readout */}
-              <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-right">
+              <div className="rounded-xl border border-pink-500/30 bg-pink-500/10 px-4 py-2 text-right">
                 <p className="text-[11px] font-medium text-slate-300">
                   {activePoint.month} Projected Cash
                 </p>
@@ -182,8 +182,8 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
               >
                 <defs>
                   <linearGradient id="cashAreaGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#34D399" stopOpacity="0.34" />
-                    <stop offset="100%" stopColor="#34D399" stopOpacity="0.0" />
+                    <stop offset="0%" stopColor="#F472B6" stopOpacity="0.34" />
+                    <stop offset="100%" stopColor="#F472B6" stopOpacity="0.0" />
                   </linearGradient>
                 </defs>
 
@@ -227,7 +227,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
                 <motion.path
                   d={linePath}
                   fill="none"
-                  stroke="#34D399"
+                  stroke="#F472B6"
                   strokeWidth="3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -242,7 +242,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
                   y1={padTop}
                   x2={activePoint.x}
                   y2={padTop + plotH}
-                  stroke="rgba(52, 211, 153, 0.45)"
+                  stroke="rgba(244, 114, 182, 0.45)"
                   strokeWidth="1.5"
                   strokeDasharray="3 3"
                 />
@@ -269,8 +269,8 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
                         cx={pt.x}
                         cy={pt.y}
                         r={isActive ? 7 : 4}
-                        fill={isActive ? "#34D399" : "#0B1320"}
-                        stroke="#34D399"
+                        fill={isActive ? "#F472B6" : "#180B15"}
+                        stroke="#F472B6"
                         strokeWidth={isActive ? 3 : 2}
                         className="transition-all duration-150"
                       />
@@ -278,7 +278,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
                         x={pt.x}
                         y={chartH - 8}
                         textAnchor="middle"
-                        fill={isActive ? "#34D399" : "#94A3B8"}
+                        fill={isActive ? "#F472B6" : "#94A3B8"}
                         fontSize="11"
                         fontWeight={isActive ? "700" : "500"}
                         fontFamily="var(--font-mono)"
@@ -301,7 +301,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
               </div>
               <div>
                 <p className="text-[11px] text-slate-400">Projected Revenue</p>
-                <p className="mt-0.5 font-mono text-sm font-bold text-emerald-400 tabular-nums">
+                <p className="mt-0.5 font-mono text-sm font-bold text-pink-400 tabular-nums">
                   ${activePoint.revenue}K
                 </p>
               </div>
@@ -343,7 +343,7 @@ export function ForecastingShowcase({ onSelectPlan }: ForecastingShowcaseProps) 
                 onClick={() => onSelectPlan("advisory")}
                 whileHover={prefersReducedMotion ? undefined : { y: -2 }}
                 whileTap={{ scale: 0.98 }}
-                className="btn-sheen group inline-flex items-center gap-2 rounded-xl bg-mint-glow px-5 py-2.5 text-sm font-semibold text-navy-deep shadow-lg shadow-emerald-500/20 cursor-pointer"
+                className="btn-sheen group inline-flex items-center gap-2 rounded-xl bg-mint-glow px-5 py-2.5 text-sm font-semibold text-navy-deep shadow-lg shadow-pink-500/20 cursor-pointer"
               >
                 <span>Get Advisory Pro ($600/mo)</span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />

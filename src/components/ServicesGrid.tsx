@@ -29,7 +29,7 @@ export function ServicesGrid() {
     <section id="services" className="py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold uppercase tracking-widest text-emerald-700">
+          <p className="text-xs font-semibold uppercase tracking-widest text-pink-700">
             What Ledgeryak Delivers
           </p>
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
@@ -59,8 +59,8 @@ export function ServicesGrid() {
                 whileHover={prefersReducedMotion ? undefined : { y: -6 }}
                 className={`group relative overflow-hidden rounded-2xl border p-6 transition-shadow duration-300 ${
                   service.isProFeature
-                    ? "border-emerald-200 bg-gradient-to-b from-emerald-50/70 to-white hover:border-emerald-400 hover:shadow-xl hover:shadow-emerald-900/10"
-                    : "border-slate-200/90 bg-white hover:border-emerald-400/80 hover:shadow-xl hover:shadow-slate-900/8"
+                    ? "border-pink-200 bg-gradient-to-b from-pink-50/70 to-white hover:border-pink-400 hover:shadow-xl hover:shadow-pink-900/10"
+                    : "border-slate-200/90 bg-white hover:border-pink-400/80 hover:shadow-xl hover:shadow-slate-900/8"
                 }`}
               >
                 <div className="flex items-start justify-between gap-3">
@@ -68,7 +68,7 @@ export function ServicesGrid() {
                     className={`flex h-11 w-11 items-center justify-center rounded-xl transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3 ${
                       service.isProFeature
                         ? "bg-forest text-mint-glow shadow-sm"
-                        : "bg-emerald-50 text-forest group-hover:bg-forest group-hover:text-white"
+                        : "bg-pink-50 text-forest group-hover:bg-forest group-hover:text-white"
                     }`}
                   >
                     <Icon className="h-5 w-5" />
@@ -78,7 +78,7 @@ export function ServicesGrid() {
                     className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${
                       service.isProFeature
                         ? "bg-forest text-white"
-                        : "bg-slate-100 text-slate-600 group-hover:bg-emerald-50 group-hover:text-emerald-800"
+                        : "bg-slate-100 text-slate-600 group-hover:bg-pink-50 group-hover:text-pink-800"
                     }`}
                   >
                     {service.tierBadge}
@@ -95,7 +95,7 @@ export function ServicesGrid() {
 
                 <a
                   href={service.isProFeature ? "#forecasting" : "#pricing"}
-                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-forest opacity-80 transition-all duration-200 group-hover:opacity-100 group-hover:text-emerald-700"
+                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-forest opacity-80 transition-all duration-200 group-hover:opacity-100 group-hover:text-pink-700"
                 >
                   <span>
                     {service.isProFeature
@@ -108,7 +108,7 @@ export function ServicesGrid() {
                 {/* Bottom accent bar expanding on hover without layout shift */}
                 <span
                   aria-hidden="true"
-                  className="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-forest to-emerald-400 transition-transform duration-300 ease-out group-hover:scale-x-100"
+                  className="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-forest to-pink-400 transition-transform duration-300 ease-out group-hover:scale-x-100"
                 />
               </motion.div>
             );

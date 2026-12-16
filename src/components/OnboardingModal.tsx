@@ -77,7 +77,7 @@ export function OnboardingModal({
           >
             <div className="flex items-center justify-between border-b border-slate-100 bg-alabaster px-6 py-4">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
+                <p className="text-xs font-semibold uppercase tracking-wider text-pink-700">
                   Ledgeryak Onboarding
                 </p>
                 <h3
@@ -100,7 +100,7 @@ export function OnboardingModal({
 
             {submitted ? (
               <div className="p-8 text-center">
-                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-forest">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-pink-100 text-forest">
                   <CheckCircle2 className="h-8 w-8" />
                 </div>
                 <h4 className="mt-4 font-display text-2xl font-bold text-slate-900">
@@ -144,8 +144,8 @@ export function OnboardingModal({
                           onClick={() => onChangePlan(plan.id)}
                           className={`rounded-xl border px-3 py-2.5 text-left transition-all cursor-pointer ${
                             active
-                              ? "border-forest bg-emerald-50/80 ring-1 ring-forest"
-                              : "border-slate-200 bg-white hover:border-emerald-300"
+                              ? "border-forest bg-pink-50/80 ring-1 ring-forest"
+                              : "border-slate-200 bg-white hover:border-pink-300"
                           }`}
                         >
                           <p className="text-xs font-bold text-slate-900">
@@ -159,7 +159,7 @@ export function OnboardingModal({
                     })}
                   </div>
                   {activePlan.isTopTier && (
-                    <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700">
+                    <p className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-pink-700">
                       <Sparkles className="h-3.5 w-3.5" />
                       Includes 12-month Cash Flow Forecasting &amp; 3-Statement
                       Financial Modeling
@@ -181,7 +181,7 @@ export function OnboardingModal({
                     value={companyName}
                     onChange={(e) => setCompanyName(e.target.value)}
                     placeholder="Acme Labs Inc."
-                    className="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-forest focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
+                    className="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-forest focus:outline-none focus:ring-2 focus:ring-pink-500/20"
                   />
                 </div>
 
@@ -199,7 +199,7 @@ export function OnboardingModal({
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="founder@acmelabs.com"
-                    className="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-forest focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
+                    className="mt-1.5 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-forest focus:outline-none focus:ring-2 focus:ring-pink-500/20"
                   />
                 </div>
 
@@ -214,7 +214,7 @@ export function OnboardingModal({
                     id="monthly-spend"
                     value={monthlySpend}
                     onChange={(e) => setMonthlySpend(e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-forest focus:outline-none focus:ring-2 focus:ring-emerald-500/20"
+                    className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-forest focus:outline-none focus:ring-2 focus:ring-pink-500/20"
                   >
                     <option value="Under $10K/mo">Under $10K/mo</option>
                     <option value="$10K–$50K/mo">$10K–$50K/mo</option>

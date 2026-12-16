@@ -60,7 +60,7 @@ function PlanCard({
           ? "bg-navy-deep text-white shadow-2xl shadow-forest/20"
           : plan.isPopular
             ? "border-2 border-forest bg-white text-slate-900 shadow-xl shadow-forest/10"
-            : "border border-slate-200 bg-white text-slate-900 shadow-sm hover:border-emerald-400 hover:shadow-xl hover:shadow-slate-900/10"
+            : "border border-slate-200 bg-white text-slate-900 shadow-sm hover:border-pink-400 hover:shadow-xl hover:shadow-slate-900/10"
       }`}
     >
       {/* Cursor-tracking radial spotlight */}
@@ -70,8 +70,8 @@ function PlanCard({
         style={{
           opacity: spotlight.active ? 1 : 0,
           background: plan.isTopTier
-            ? `radial-gradient(360px circle at ${spotlight.x}% ${spotlight.y}%, rgba(52, 211, 153, 0.16), transparent 70%)`
-            : `radial-gradient(360px circle at ${spotlight.x}% ${spotlight.y}%, rgba(16, 185, 129, 0.10), transparent 70%)`,
+            ? `radial-gradient(360px circle at ${spotlight.x}% ${spotlight.y}%, rgba(244, 114, 182, 0.18), transparent 70%)`
+            : `radial-gradient(360px circle at ${spotlight.x}% ${spotlight.y}%, rgba(236, 72, 153, 0.11), transparent 70%)`,
         }}
       />
 
@@ -80,7 +80,7 @@ function PlanCard({
         <div>
           <p
             className={`text-xs font-semibold uppercase tracking-wider ${
-              plan.isTopTier ? "text-mint-glow" : "text-emerald-700"
+              plan.isTopTier ? "text-mint-glow" : "text-pink-700"
             }`}
           >
             {plan.tagline}
@@ -92,7 +92,7 @@ function PlanCard({
           <span
             className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-[11px] font-semibold whitespace-nowrap ${
               plan.isTopTier
-                ? "bg-emerald-500/20 text-mint-glow border border-emerald-400/40"
+                ? "bg-pink-500/20 text-mint-glow border border-pink-400/40"
                 : "bg-forest text-white"
             }`}
           >
@@ -125,7 +125,7 @@ function PlanCard({
       </p>
 
       {plan.highlightNote && (
-        <div className="relative mt-4 rounded-xl border border-emerald-400/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-semibold text-mint-glow">
+        <div className="relative mt-4 rounded-xl border border-pink-400/30 bg-pink-500/10 px-3.5 py-2 text-xs font-semibold text-mint-glow">
           ★ {plan.highlightNote}
         </div>
       )}
@@ -133,7 +133,7 @@ function PlanCard({
       {/* Divider */}
       <div
         className={`relative my-6 h-px ${
-          plan.isTopTier ? "bg-slate-800" : "bg-slate-200/80"
+          plan.isTopTier ? "bg-rose-950/70" : "bg-slate-200/80"
         }`}
       />
 
@@ -144,8 +144,8 @@ function PlanCard({
             <span
               className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full transition-transform duration-200 group-hover:scale-110 ${
                 plan.isTopTier
-                  ? "bg-emerald-500/20 text-mint-glow"
-                  : "bg-emerald-100 text-forest"
+                  ? "bg-pink-500/20 text-mint-glow"
+                  : "bg-pink-100 text-forest"
               }`}
             >
               <Check className="h-3.5 w-3.5" />
@@ -165,9 +165,9 @@ function PlanCard({
           type="button"
           onClick={onSelect}
           whileTap={{ scale: 0.98 }}
-          className={`btn-sheen group/btn flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-semibold transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400 ${
+          className={`btn-sheen group/btn flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-semibold transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 ${
             plan.isTopTier
-              ? "bg-emerald-500 text-navy-deep hover:bg-mint-glow shadow-lg shadow-emerald-500/20"
+              ? "bg-pink-500 text-white hover:bg-mint-glow hover:text-navy-deep shadow-lg shadow-pink-500/25"
               : plan.isPopular
                 ? "bg-forest text-white hover:bg-forest-dark shadow-md shadow-forest/20"
                 : "border border-slate-300 bg-alabaster text-slate-900 hover:border-forest hover:bg-forest hover:text-white"
@@ -182,7 +182,7 @@ function PlanCard({
 
   if (plan.isTopTier) {
     return (
-      <div className="pro-tier-border rounded-2xl p-[2px] shadow-2xl shadow-emerald-950/20">
+      <div className="pro-tier-border rounded-2xl p-[2px] shadow-2xl shadow-pink-950/25">
         {innerCard}
       </div>
     );
@@ -211,7 +211,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mx-auto max-w-2xl text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-forest">
+          <div className="inline-flex items-center gap-2 rounded-full border border-pink-200 bg-pink-50 px-3.5 py-1 text-xs font-semibold text-forest">
             <span>Simple Subscription Pricing • $200 to $600/mo</span>
           </div>
           <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
@@ -274,7 +274,7 @@ export function PricingSection({ onSelectPlan }: PricingSectionProps) {
                 {COMPARISON_ROWS.map((row) => (
                   <tr
                     key={row.key}
-                    className="transition-colors hover:bg-emerald-50/50"
+                    className="transition-colors hover:bg-pink-50/50"
                   >
                     <td className="px-6 py-4 font-medium text-slate-800">
                       {row.label}
