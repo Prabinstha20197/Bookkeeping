@@ -182,7 +182,7 @@ export function Hero({ onSelectPlan }: HeroProps) {
             <div className="flex items-center justify-between border-b border-slate-100 pb-4">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-pink-700">
-                  Ledgeryak Command Ledger
+                  Ledgeryak Ledger
                 </p>
                 <h2 className="mt-0.5 font-display text-lg font-bold text-slate-900">
                   March Close &amp; Cash Runway
