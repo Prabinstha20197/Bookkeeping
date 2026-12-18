@@ -95,7 +95,7 @@ export function Hero({ onSelectPlan }: HeroProps) {
         >
           <div className="inline-flex items-center gap-2 rounded-full border border-pink-200 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-forest shadow-xs backdrop-blur-xs">
             <span className="inline-block h-2 w-2 rounded-full bg-pink-500 animate-pulse" />
-            <span>Subscription Bookkeeping • $200 to $600/mo</span>
+            <span>Subscription Bookkeeping • $200 to $800/mo</span>
           </div>
 
           <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.4rem] lg:leading-[1.08]">
